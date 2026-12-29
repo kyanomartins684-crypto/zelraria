@@ -1,0 +1,39 @@
+# Build output and Xcode data
+build/
+build-*/
+DerivedData/
+DerivedData-*/
+*.xcresult
+*.log
+
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# macOS
+.DS_Store
+._*
+
+# Screenshots and capture output
+Screenshots/
+*.png
+!Zelraria/Assets.xcassets/**/*.png
+!IconDesign/**/*.png
+!android/app/src/main/res/**/*.png
+
+# Android build output and local config
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+
+# Node and temp files
+node_modules/
+*.tmp

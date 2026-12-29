@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {
+      "name": "Zelraria",
+      "layers": [
+        {
+          "name": "Foreground",
+          "image-name": "foreground.png"
+        },
+        {
+          "name": "Middle",
+          "image-name": "middle.png"
+        },
+        {
+          "name": "Background",
+          "image-name-specializations": [
+            {
+              "value": "background.png"
+            },
+            {
+              "appearance": "dark",
+              "value": "background_dark.png"
+            },
+            {
+              "appearance": "tinted",
+              "value": "background.png"
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.35
+      },
+      "specular": true,
+      "lighting": "combined",
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "iOS",
+      "macOS"
+    ]
+  }
+}
